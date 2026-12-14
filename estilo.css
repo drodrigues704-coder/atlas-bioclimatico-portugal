@@ -368,7 +368,7 @@ h2 { font-size: var(--t-subtitulo); margin-bottom: 0.5rem; }
 .sobre section { max-width: 38rem; }
 .sobre h3 { font-family: var(--serifa); font-weight: 600; font-size: var(--t-subtitulo); margin: 1.5rem 0 0.5rem; }
 .sobre p, .sobre li { line-height: 1.55; }
-.sobre ul { padding-left: 1.125rem; }
+.sobre ul, .sobre ol { padding-left: 1.125rem; }
 .sobre li { margin-bottom: 0.375rem; }
 .sobre__nota { color: var(--tinta-suave); font-size: var(--t-pequeno); }
 .definicoes { margin: 0; }

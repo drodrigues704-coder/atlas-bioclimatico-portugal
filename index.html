@@ -36,8 +36,8 @@
         <dl id="series-resumo" class="series-resumo"></dl>
         <details class="notas">
           <summary>Notas</summary>
-        <p id="series-nota-mapa" class="aviso" hidden>O valor do mapa calcula-se sobre os meses médios de 1991–2020 e pode ser diferente da média dos valores de cada ano: no Ic e no Itc porque o mês mais quente e o mais frio mudam de ano para ano; na Tp, em alta montanha, porque os meses abaixo de 0 °C não são os mesmos todos os anos; no Io porque é uma razão (a média das razões de cada ano não é a razão das médias).</p>
-        <p class="aviso">Valores de cada ano, não classes: as classificações bioclimáticas referem-se a normais de 30 anos. Tendência pelo declive de Theil–Sen.</p>
+        <p id="series-nota-mapa" class="aviso" hidden>O valor do mapa calcula-se sobre os meses médios de 1991–2020 e pode ser diferente da média dos valores de cada ano. No Ic e no Itc, é porque o mês mais quente e o mais frio mudam de ano para ano. Na Tp, em alta montanha, é porque os meses abaixo de 0 °C não são os mesmos todos os anos. No Io, é por ser uma razão (a média das razões de cada ano não é a razão das médias).</p>
+        <p class="aviso">São valores de cada ano, não classes. As classificações bioclimáticas referem-se a normais de 30 anos. A tendência é o declive de Theil–Sen.</p>
         </details>
       </section>
 
@@ -94,9 +94,9 @@
       </section>
 
       <footer class="creditos">
-        <p>Contém informação modificada do Copernicus Climate Change Service [2026] — reanálises CERRA e CERRA-Land, licença CC-BY 4.0; os dados foram recortados, agregados em normais e classificados. Nem a Comissão Europeia nem o ECMWF são responsáveis pelo uso que possa ser feito desta informação.</p>
+        <p>Contém informação modificada do Copernicus Climate Change Service [2026] (reanálises CERRA e CERRA-Land, licença CC-BY 4.0). Os dados foram recortados, agregados em normais e classificados. Nem a Comissão Europeia nem o ECMWF são responsáveis pelo uso que possa ser feito desta informação.</p>
         <p>Limites: CAOP 2021 e, nas NUTS, CAOP 2024 © DGT (CC BY 4.0). Validação: normais climatológicas do IPMA. Classificação: Rivas-Martínez, Rivas-Sáenz &amp; Penas (2011), <i>Global Geobotany</i> 1.</p>
-        <p>O mapa é uma suavização visual de células da CERRA de ~5,5 km; o ponto escolhido mostra as classes e o contorno da célula. Junto à costa, algumas células mostram o valor da célula de terra mais próxima — o ponto indica quando.</p>
+        <p>O mapa é uma suavização visual de células da CERRA de ~5,5 km. O ponto escolhido mostra as classes e o contorno da célula. Junto à costa, algumas células mostram o valor da célula de terra mais próxima. O painel do ponto avisa quando isso acontece.</p>
       </footer>
     </aside>
 
@@ -142,7 +142,7 @@
 
     <section id="s-o-que-e">
       <h3>O que é</h3>
-      <p>Um atlas da bioclimatologia de Portugal Continental para o clima normal de 1991–2020, segundo a classificação bioclimática mundial de Rivas-Martínez. A bioclimatologia relaciona o clima com a distribuição da vegetação: os termotipos e os ombrotipos ajudam a explicar onde vive cada comunidade vegetal.</p>
+      <p>Este atlas mostra a bioclimatologia de Portugal Continental para o clima normal de 1991–2020, segundo a classificação bioclimática mundial de Rivas-Martínez. A bioclimatologia relaciona o clima com a distribuição da vegetação. Os termotipos são classes de temperatura. Os ombrotipos são classes de humidade. Juntos, ajudam a explicar onde vive cada comunidade vegetal.</p>
       <p>Escolha um mapa na lista e um lugar no mapa para ver as classes desse sítio.</p>
     </section>
 
@@ -162,14 +162,14 @@
     <section id="s-dados">
       <h3>Dados e método</h3>
       <ul>
-        <li><b>Temperatura:</b> reanálise CERRA (Copernicus), temperatura do ar a 2 m de 3 em 3 horas. Máxima e mínima diárias = maior e menor das 8 análises de cada dia; temperatura média = (máxima + mínima) / 2, como no IPMA.</li>
-        <li><b>Precipitação:</b> reanálise CERRA-Land (análise com udómetros), diária, acumulada em 24 h até às 06 UTC e contada no dia em que termina. Comparada com as normais 1991–2020 das 51 estações do IPMA: total anual igual na mediana (razão 1,01; 80 % das estações entre 0,91 e 1,17), um pouco mais de chuva no verão (≈ +20 %) e ombrotipo igual em 43 das 51 estações.</li>
+        <li><b>Temperatura:</b> reanálise CERRA (Copernicus), temperatura do ar a 2 m de 3 em 3 horas. A máxima e a mínima de cada dia são a maior e a menor das 8 análises desse dia. A temperatura média é (máxima + mínima) / 2, como no IPMA.</li>
+        <li><b>Precipitação:</b> reanálise CERRA-Land (análise com udómetros), diária, acumulada em 24 h até às 06 UTC. Cada valor conta para o dia em que termina a acumulação. O total anual é igual, na mediana, ao das normais 1991–2020 das 51 estações do IPMA (razão 1,01; 80 % das estações entre 0,91 e 1,17). No verão o Atlas tem um pouco mais de chuva (≈ +20 %). O ombrotipo é igual em 43 das 51 estações.</li>
         <li><b>Normal climatológica:</b> média dos valores mensais de cada ano de 1991 a 2020 (método da OMM).</li>
-        <li><b>Células:</b> os dados são células da CERRA de cerca de 5,5 km de lado; o valor de cada uma representa a célula inteira, não um ponto.</li>
-        <li><b>Mapa suavizado:</b> para a leitura ser mais fácil, os valores das células são interpolados (linearmente, entre os centros das células) para uma grelha de cerca de 1 km, e as classes são calculadas sobre esses valores interpolados. É só uma suavização visual — não acrescenta detalhe que os dados não têm. Ao escolher um lugar, o painel mostra as classes da célula e o seu contorno aparece no mapa.</li>
+        <li><b>Células:</b> as células da CERRA têm cerca de 5,5 km de lado. O valor de cada uma representa a célula inteira, não um ponto.</li>
+        <li><b>Mapa suavizado:</b> para o mapa se ler melhor, os valores são interpolados linearmente entre os centros das células, para uma grelha de cerca de 1 km. As classes calculam-se sobre esses valores interpolados. Esta suavização é só visual e não acrescenta detalhe que os dados não têm. Ao escolher um lugar, o painel mostra as classes da célula e o seu contorno aparece no mapa.</li>
         <li><b>Costa:</b> nas células em que o modelo vê sobretudo mar, mostra-se o valor da célula de terra mais próxima (o painel do ponto indica quando).</li>
-        <li><b>Validação:</b> comparação com as normais 1991–2020 de 51 estações do IPMA.</li>
-        <li><b>Estações do IPMA</b> (botão no mapa): as 51 estações usadas na validação, com a indicação de se o ombrotipo e o macrobioclima do Atlas coincidem com os calculados com as normais da estação.</li>
+        <li><b>Validação:</b> comparação com as normais 1991–2020 de 51 estações do IPMA. Os erros encontrados estão em <a href="#s-limites">Limitações</a>.</li>
+        <li><b>Estações do IPMA</b> (botão no mapa): as 51 estações usadas na validação. Ao escolher uma, o painel diz se o ombrotipo e o macrobioclima do Atlas coincidem com os calculados com as normais da estação.</li>
       </ul>
     </section>
 
@@ -204,23 +204,40 @@
         <dt>Macrobioclima</dt>
         <dd>Mediterrânico quando há seca de verão: Ios2 até 2, sem compensação pela chuva de maio–agosto segundo a tabela de compensação de Rivas-Martínez et al. (2011). Caso contrário, Temperado.</dd>
         <dt>Termotipo</dt>
-        <dd>Andar térmico (por exemplo, termomediterrânico, mesomediterrânico, supratemperado), definido pelo Itc — ou pelo Tp quando Ic ≥ 21 ou Itc &lt; 120. Cada termotipo divide-se em horizonte inferior (a metade mais quente) e superior.</dd>
+        <dd>Andar térmico (por exemplo, termomediterrânico, mesomediterrânico, supratemperado), definido pelo Itc, ou pela Tp quando Ic ≥ 21 ou Itc &lt; 120. Cada termotipo divide-se em horizonte inferior (a metade mais quente) e superior.</dd>
         <dt>Ombrotipo</dt>
         <dd>Classe de humidade pelo Io: árido, semiárido (1–2), seco (2–3,6), sub-húmido (3,6–6), húmido (6–12), hiper-húmido (12–24), entre outros.</dd>
         <dt>Bioclima</dt>
-        <dd>Combina o macrobioclima com a humidade e a continentalidade — por exemplo, Mediterrânico pluviestacional-oceânico ou Temperado oceânico.</dd>
+        <dd>Combina o macrobioclima com a humidade e a continentalidade (por exemplo, Mediterrânico pluviestacional-oceânico ou Temperado oceânico).</dd>
         <dt>Variantes</dt>
         <dd>Submediterrânica: clima temperado com pelo menos um mês de verão seco (P &lt; 2,8 T). Estépica: verão mais chuvoso do que o inverno, continentalidade alta e algum mês de verão seco.</dd>
         <dt>Köppen-Geiger (complemento)</dt>
-        <dd>A classificação climática mais usada no mundo, segundo Peel, Finlayson &amp; McMahon (2007). Em Portugal: Csa (verão seco e quente, mês mais quente ≥ 22 °C), Csb (verão seco e temperado), Cfb (sem estação seca: o mês mais seco do verão não tem menos de 40 mm, ou tem mais de um terço do mês mais chuvoso do inverno) e BSk (estepe fria: a precipitação anual fica abaixo de 10 vezes um limiar que depende da temperatura média). As cores são as dos mapas mundiais de Beck et al. (2018).</dd>
+        <dd>A classificação climática mais usada no mundo, aqui com as regras de Peel, Finlayson &amp; McMahon (2007). Em Portugal aparecem estas classes:
+          <ul>
+            <li>Csa: verão seco e quente, mês mais quente ≥ 22 °C;</li>
+            <li>Csb: verão seco e temperado;</li>
+            <li>Cfb: sem estação seca (o mês mais seco do verão não tem menos de 40 mm, ou tem mais de um terço do mês mais chuvoso do inverno);</li>
+            <li>BSk: estepe fria (a precipitação anual fica abaixo de 10 vezes um limiar que depende da temperatura média).</li>
+          </ul>
+          As cores são as dos mapas mundiais de Beck et al. (2018).</dd>
         <dt>Formação vegetal (<i>A Árvore em Portugal</i>)</dt>
-        <dd>A formação vegetal do livro de F. Caldeira Cabral e G. Ribeiro Telles que o clima de cada célula indica, por regras afinadas contra os mapas esquemáticos do livro (1.ª edição de 1960), aplicadas por esta ordem: termotipo supratemperado — zona alpina; mais de 1000 mm e até 2 meses secos — carvalhal da zona temperada húmida; mínima média do mês mais frio até 2,5 °C — carvalhal da zona continental seca e fria; mais de 1000 mm — transição temperada húmida / húmida quente; continentalidade (Ic) de 15 °C ou mais — carvalhal da zona continental seca e quente se houver pelo menos 4 meses secos e menos de 800 mm, senão transição húmida quente / continental seca e quente; no resto — carvalhal da zona húmida quente. Alguns limiares estão ainda a validar. É uma aproximação a ~5,5 km: não substitui a observação do local.</dd>
+        <dd>A formação vegetal do livro de F. Caldeira Cabral e G. Ribeiro Telles que o clima de cada célula indica. As regras foram afinadas contra os mapas esquemáticos do livro (1.ª edição de 1960) e aplicam-se por esta ordem:
+          <ol>
+            <li>termotipo supratemperado: zona alpina;</li>
+            <li>mais de 1000 mm e até 2 meses secos: carvalhal da zona temperada húmida;</li>
+            <li>mínima média do mês mais frio até 2,5 °C: carvalhal da zona continental seca e fria;</li>
+            <li>mais de 1000 mm: transição temperada húmida / húmida quente;</li>
+            <li>continentalidade (Ic) de 15 °C ou mais, com pelo menos 4 meses secos e menos de 800 mm: carvalhal da zona continental seca e quente;</li>
+            <li>continentalidade (Ic) de 15 °C ou mais, nos outros casos: transição húmida quente / continental seca e quente;</li>
+            <li>no resto: carvalhal da zona húmida quente.</li>
+          </ol>
+          Alguns limiares estão ainda a validar. É uma aproximação a ~5,5 km e não substitui a observação do local.</dd>
         <dt>PROF: sub-regiões homogéneas e corredores ecológicos (referência)</dt>
-        <dd>Os Programas Regionais de Ordenamento Florestal (ICNF) dividem o Continente em 132 sub-regiões homogéneas, cada uma com três funções gerais dos espaços florestais (conservação, produção, proteção, silvopastorícia, caça e pesca, recreio e paisagem) e as espécies a privilegiar. Grupo I: espécies com aptidão no território; uma área com espécies do Grupo I só se reconverte para outra do Grupo I. Grupo II: outras espécies a privilegiar. Fora dos dois grupos, só com fundamentação técnica e autorização do ICNF. As listas são as do regulamento de cada PROF; as normas vinculam diretamente os particulares e a consulta aqui não dispensa o texto legal. Ao clicar num ponto, em qualquer mapa, o painel mostra a sub-região, as funções, se o ponto está num corredor ecológico e as espécies dos dois grupos. Na versão completa, no Alentejo e em Lisboa e Vale do Tejo, mostra também o potencial climático de cada espécie (Boa, Regular ou Baixa): a matriz do PROF aplicada às classes de 1991–2020 da célula, sem o solo (não é a aptidão).</dd>
+        <dd>Os Programas Regionais de Ordenamento Florestal (ICNF) dividem o Continente em 132 sub-regiões homogéneas. Cada uma tem três funções gerais dos espaços florestais (conservação, produção, proteção, silvopastorícia, caça e pesca, recreio e paisagem) e uma lista de espécies a privilegiar. O Grupo I tem as espécies com aptidão no território. Uma área com espécies do Grupo I só se reconverte para outra do Grupo I. O Grupo II tem outras espécies a privilegiar. Fora dos dois grupos, só com fundamentação técnica e autorização do ICNF. As listas são as do regulamento de cada PROF; as normas vinculam diretamente os particulares e a consulta aqui não dispensa o texto legal. Ao clicar num ponto, em qualquer mapa, o painel mostra a sub-região, as funções, se o ponto está num corredor ecológico e as espécies dos dois grupos. Na versão completa, no Alentejo e em Lisboa e Vale do Tejo, mostra também o potencial climático de cada espécie (Boa, Regular ou Baixa). É a matriz do PROF aplicada às classes de 1991–2020 da célula. Não conta com o solo, por isso não é a aptidão.</dd>
         <dt>Carta Ecológica (referência)</dt>
-        <dd>A carta fito-edafo-climática de J. de Pina Manique e Albuquerque (1:1 000 000), na versão do Atlas do Ambiente (1982; a 1.ª edição é de 1954). Não é calculada pelo Atlas: mostra-se como é, para comparar uma zonagem clássica, feita a partir da vegetação e das culturas observadas, com o clima de 1991–2020. As zonas fitoclimáticas vão das atlânticas (SA subatlântica, OA oro-atlântica…) às mediterrâneas (SM submediterrânea, IM ibero-mediterrânea, M eumediterrânea…); um código como SA.MA junta o carácter de duas zonas. As zonas edafo-climáticas dependem do solo: calco- (calcários), psamo- (areias), aluvio- (aluviões), halo- (salgados) e eolo-. Os andares são classes de altitude (basal, abaixo de 400 m, a erminiano, acima de 1300 m). As espécies são as que a carta indica para cada zona.</dd>
+        <dd>A carta fito-edafo-climática de J. de Pina Manique e Albuquerque (1:1 000 000), na versão do Atlas do Ambiente (1982; a 1.ª edição é de 1954). Não é calculada pelo Atlas e mostra-se como é. Serve para comparar o clima de 1991–2020 com uma zonagem clássica, feita a partir da vegetação e das culturas observadas. As zonas fitoclimáticas vão das atlânticas (SA subatlântica, OA oro-atlântica…) às mediterrâneas (SM submediterrânea, IM ibero-mediterrânea, M eumediterrânea…); um código como SA.MA junta o carácter de duas zonas. As zonas edafo-climáticas dependem do solo: calco- (calcários), psamo- (areias), aluvio- (aluviões), halo- (salgados) e eolo-. Os andares são classes de altitude (basal, abaixo de 400 m, a erminiano, acima de 1300 m). As espécies são as que a carta indica para cada zona.</dd>
         <dt>Outras cartas de referência (Atlas do Ambiente)</dt>
-        <dd>Zonas fitogeográficas (1999), solos segundo a FAO (1978), acidez e alcalinidade dos solos (1979), Carta Litológica (1982) e capacidade de uso do solo (1982), todas a 1:1 000 000, com as legendas e as cores oficiais do Atlas do Ambiente Digital. Mostram-se como são, para apoiar a leitura do lugar; ao clicar, o painel diz a classe da carta em vista. São cartas antigas e generalizadas: não substituem a observação nem a análise do solo do local.</dd>
+        <dd>Zonas fitogeográficas (1999), solos segundo a FAO (1978), acidez e alcalinidade dos solos (1979), Carta Litológica (1982) e capacidade de uso do solo (1982), todas a 1:1 000 000, com as legendas e as cores oficiais do Atlas do Ambiente Digital. Mostram-se como são. Ao clicar, o painel diz a classe da carta em vista. São cartas antigas e generalizadas, por isso não substituem a observação nem a análise do solo do local.</dd>
       </dl>
       <p class="sobre__nota">Os limites das classes de Rivas-Martínez seguem as tabelas de Rivas-Martínez et al. (2011): num limite exato, o valor pertence à classe de baixo. No Köppen-Geiger seguem a Tabela 1 de Peel et al. (2007) (por exemplo, um mês mais quente de 22,0 °C já é "verão quente").</p>
     </section>
@@ -229,8 +246,8 @@
       <h3>Limitações</h3>
       <ul>
         <li>Uma célula de 5,5 km não vê o frio dos fundos de vale: nas estações de vale, as mínimas da CERRA chegam a ser 2–4 °C mais altas do que as observadas.</li>
-        <li>As máximas da CERRA são, em média, 0,8 °C mais baixas e as mínimas 0,9 °C mais altas do que as do IPMA; na média (máx. + mín.) / 2 os dois erros quase se anulam (+0,03 °C).</li>
-        <li>A precipitação da CERRA-Land tem o total anual certo (mediana igual à do IPMA), mas é cerca de 20 % mais alta no verão (mais no Alentejo e no Algarve, onde os totais de verão são muito pequenos) e cerca de 7 % mais baixa nas serras do Noroeste acima de 800 m. O ombrotipo coincide com o das estações do IPMA em 43 de 51.</li>
+        <li>As máximas da CERRA são, em média, 0,8 °C mais baixas do que as do IPMA. As mínimas são 0,9 °C mais altas. Na média (máx. + mín.) / 2 os dois erros quase se anulam (+0,03 °C).</li>
+        <li>O total anual de precipitação da CERRA-Land é igual ao do IPMA na mediana. No verão é cerca de 20 % mais alto. A diferença é maior no Alentejo e no Algarve, onde os totais de verão são muito pequenos. Nas serras do Noroeste acima de 800 m é cerca de 7 % mais baixo. O ombrotipo coincide com o das estações do IPMA em 43 de 51.</li>
         <li>Nos cabos e na costa estreita, o clima mostrado é o da célula, mais continental do que o da linha de costa.</li>
         <li>As classificações referem-se ao clima normal de 30 anos, não a anos isolados.</li>
       </ul>

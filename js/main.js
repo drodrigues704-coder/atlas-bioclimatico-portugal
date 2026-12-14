@@ -393,7 +393,7 @@ function criarDiagrama(metaClima) {
     const nota = $("walter-altitude");
     nota.textContent = ajustado
       ? `Temperaturas levadas do relevo do modelo (a altitude a que foram calculadas) à do ponto com ${numero(metaClima.gradiente, 2)} °C por 100 m; a precipitação é a da célula.` +
-        (clima.vale ? " Atenção: o ponto fica abaixo da célula, num vale — as noites frias dos fundos de vale (inversões, lagos de ar frio) não estão representadas e as mínimas podem ser bem mais baixas." : "")
+        (clima.vale ? " Atenção: o ponto fica abaixo da célula, num vale. As noites frias dos fundos de vale (inversões, lagos de ar frio) não estão representadas e as mínimas podem ser bem mais baixas." : "")
       : "Sem a altitude deste ponto: mostram-se os valores da célula, sem ajuste.";
     nota.classList.toggle("aviso--ensaio", Boolean(clima.vale));
     $("walter-tabela").replaceChildren(...tabelaMensal(clima).map((m) =>

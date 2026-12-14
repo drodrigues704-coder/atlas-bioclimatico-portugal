@@ -8,16 +8,21 @@ a de Köppen-Geiger como complemento.
 
 ## O que tem
 
-- **11 mapas:** classificações (continentalidade, macrobioclima, termotipos,
-  ombrotipos, bioclimas e Köppen-Geiger) e intervalos de índices e temperatura.
-- **Ao escolher um lugar:** as classes da célula. Índices, séries anuais e diagrama
-  ombrotérmico fazem parte da análise completa, que não está neste site. Para a
-  pedir: drodrigues704@gmail.com.
+- **12 mapas:** classificações (continentalidade, macrobioclima, termotipos,
+  ombrotipos, bioclimas, Köppen-Geiger e formação vegetal) e intervalos de índices
+  e temperatura.
+- **8 cartas de referência:** sub-regiões homogéneas e corredores ecológicos dos
+  PROF, Carta Ecológica, zonas fitogeográficas, solos, pH dos solos, litologia e
+  capacidade de uso do solo.
+- **Ao escolher um lugar:** as classes da célula. Os índices, as séries anuais e o
+  diagrama ombrotérmico não estão neste site. Fazem parte da versão completa, que
+  também gera relatórios em PDF por área. Para a pedir, escreva para
+  drodrigues704@gmail.com.
 - **Estações do IPMA:** as 51 estações usadas na validação.
 - **"Sobre o Atlas e definições":** dados, método, definições, limitações e fontes.
 
 ## Licença
 
-O código do site (HTML, CSS e JavaScript) é MIT: ver `LICENSE`. Os mapas, as
-classificações e os restantes resultados têm todos os direitos reservados: ver
-`LICENCA_RESULTADOS.md`.
+O código do site (HTML, CSS e JavaScript) tem licença MIT, que está em `LICENSE`.
+Os mapas, as classificações e os restantes resultados têm todos os direitos
+reservados. As condições estão em `LICENCA_RESULTADOS.md`.

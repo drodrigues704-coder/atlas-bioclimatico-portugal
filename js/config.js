@@ -109,7 +109,7 @@ const TODAS_AS_CAMADAS = [
     nome: "Macrobioclima",
     tipo: "classes",
     precipitacao: true,
-    descricao: "Mediterrânico ou Temperado: Temperado quando o verão não tem secura (Ios2 > 2) ou a compensa (Tabela 6 de Rivas-Martínez et al. 2011).",
+    descricao: "Temperado quando o verão não é seco (Ios2 > 2) ou quando a secura é compensada (Tabela 6 de Rivas-Martínez et al. 2011). Nos outros casos, Mediterrânico.",
     cores: ["#d9a441", "#3f8f5f"],
   },
   {
@@ -154,7 +154,7 @@ const TODAS_AS_CAMADAS = [
     nome: "Köppen-Geiger",
     tipo: "classes",
     precipitacao: true,
-    descricao: "Classificação climática de Köppen-Geiger (Peel, Finlayson & McMahon 2007), como complemento: Csa/Csb — verão seco, quente ou temperado; Cfb — sem estação seca; BSk — estepe fria.",
+    descricao: "Classificação climática de Köppen-Geiger (Peel, Finlayson & McMahon 2007), como complemento. Csa: verão seco e quente. Csb: verão seco e temperado. Cfb: sem estação seca. BSk: estepe fria.",
     // Cores-padrão dos mapas de Köppen-Geiger (Beck et al. 2018), pela ordem de bioclima.koppen.KOPPEN.
     cores: ["#0000ff", "#0078ff", "#46aafa", "#ff0000", "#ff9696", "#f5a500", "#ffdc64",
             "#ffff00", "#c8c800", "#969600", "#96ff96", "#64c864", "#329632", "#c8ff50", "#64ff50", "#32c800",
